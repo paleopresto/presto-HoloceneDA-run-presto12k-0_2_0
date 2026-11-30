@@ -1,0 +1,26 @@
+{
+  "title": "Presto12k-DA: Holocene data assimilation reconstruction of temperature from the Presto12k compilation (version 0.2.0)",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "McKay, Nicholas P.",
+      "affiliation": "School of Earth and Sustainability, Northern Arizona University"
+    },
+    {
+      "name": "Edge, David C.",
+      "affiliation": "School of Earth and Sustainability, Northern Arizona University"
+    },
+    {
+      "name": "Erb, Michael P.",
+      "affiliation": "Department of Geological and Environmental Sciences, Appalachian State University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "description": "<p>Presto12k-DA, a reconstruction of Holocene surface temperature fields and global mean surface temperature with the Holocene data assimilation, run on the Presto platform from version 0.2.0 of the Presto12k compilation (LiPDverse export 2026-11-17b). The repository holds the configuration, the containerized workflow and the outputs, and reproduces the reconstruction.</p><p>The reconstruction outputs are released under CC BY 4.0; the code is under the repository's GPL-3.0 license. These files accompany McKay et al., Presto: open, interactive and reproducible paleoclimate reconstructions (submitted to Climate of the Past).</p>",
+  "keywords": [
+    "paleoclimate",
+    "reconstruction",
+    "Presto",
+    "LiPDverse"
+  ]
+}
